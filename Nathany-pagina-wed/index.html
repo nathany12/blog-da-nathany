@@ -4,64 +4,72 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mundo dos Doramas | Blog</title>
-    
-    <style>
-        /* CONFIGURAÇÕES GERAIS E RESETS */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        }
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Mundo dos Doramas</h1>
+        <p>Um blog leve sobre doramas, romance e maratonas de séries asiáticas.</p>
+    </header>
 
-        body {
-            background-color: #f9f6f0; /* Fundo off-white caloroso */
-            color: #333333;
-            line-height: 1.6;
-        }
+    <nav>
+        <a href="#posts">Início</a>
+        <a href="#mais-lidos">Mais Lidos</a>
+        <a href="#sobre">Sobre</a>
+    </nav>
 
-        /* CABEÇALHO (HEADER) E NAVEGAÇÃO */
-        header {
-            background-color: #ffb7c5; /* Rosa pastel clássico de dorama */
-            color: #ffffff;
-            padding: 2.5rem 1rem;
-            text-align: center;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
-        }
+    <div class="container">
+        <main id="posts">
+            <article class="post">
+                <div class="post-meta">Drama · 18 de junho de 2026</div>
+                <h2>O novo dorama romântico que conquistou o público</h2>
+                <p>Descubra por que esta produção é o assunto do momento entre os fãs de doramas.</p>
+                <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=1200&q=80" alt="Cena romântica de dorama">
+                <a class="btn-read-more" href="#mais-lidos">Continuar Lendo</a>
+            </article>
 
-        header h1 {
-            font-size: 2.8rem;
-            margin-bottom: 0.5rem;
-            font-weight: 700;
-            letter-spacing: -1px;
-        }
+            <article class="post">
+                <div class="post-meta">Comédia Romântica · 12 de junho de 2026</div>
+                <h2>5 doramas perfeitos para maratonar no fim de semana</h2>
+                <p>Seleção especial com histórias emocionantes, personagens carismáticos e finais inesquecíveis.</p>
+                <img src="https://images.unsplash.com/photo-1481349518771-20055b2a7b24?auto=format&fit=crop&w=1200&q=80" alt="Maratona de doramas">
+                <a class="btn-read-more" href="#mais-lidos">Continuar Lendo</a>
+            </article>
 
-        header p {
-            font-size: 1.1rem;
-            opacity: 0.9;
-        }
+            <article class="post">
+                <div class="post-meta">Suspense · 05 de junho de 2026</div>
+                <h2>Dorama de suspense: por que todo mundo está falando dele</h2>
+                <p>Entenda os elementos que tornam essa trama uma experiência inesquecível para os fãs.</p>
+                <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=1200&q=80" alt="Cena de suspense de dorama">
+                <a class="btn-read-more" href="#mais-lidos">Continuar Lendo</a>
+            </article>
+        </main>
 
-        nav {
-            background-color: #ffffff;
-            text-align: center;
-            padding: 0.8rem;
-            border-bottom: 1px solid #e8e4dc;
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-        }
+        <aside>
+            <h3>Sobre o Blog</h3>
+            <p>Um espaço para fãs de doramas encontrarem novidades, dicas e resenhas.</p>
 
-        nav a {
-            color: #ff6b81;
-            text-decoration: none;
-            margin: 0 1.2rem;
-            font-weight: bold;
-            font-size: 1rem;
-            transition: color 0.3s ease;
-        }
+            <h3>Posts recentes</h3>
+            <ul>
+                <li><a href="#">Melhores OSTs de doramas em 2026</a></li>
+                <li><a href="#">Como montar sua lista de doramas</a></li>
+                <li><a href="#">Top 10 casais que nos fizeram chorar</a></li>
+            </ul>
 
-        nav a:hover {
-            color: #ff4757;
-        }
+            <h3>Tags</h3>
+            <ul>
+                <li><a href="#">Romance</a></li>
+                <li><a href="#">Comédia</a></li>
+                <li><a href="#">Suspense</a></li>
+                <li><a href="#">Histórias reais</a></li>
+            </ul>
+        </aside>
+    </div>
 
-        /*.
+    <footer>
+        <p>© 2026 Mundo dos Doramas. Criado com amor para fãs de dorama.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
